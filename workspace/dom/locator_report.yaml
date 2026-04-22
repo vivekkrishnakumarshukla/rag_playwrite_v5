@@ -1,0 +1,582 @@
+route_count: 1
+routes:
+- url: https://www.saucedemo.com/
+  title: Swag Labs
+  elements:
+  - tag: div
+    role: ''
+    text: 'Accepted usernames are: standard_user locked_out_user problem_user performance_glitch_user
+      error_user visual_user Password for all users: secret_sauce'
+    label: ''
+    placeholder: ''
+    name: ''
+    element_id: ''
+    test_id: login-container
+    css_path: div[data-testid="login-container"]
+    visible: true
+    recommended_locators:
+    - locator: '[data-testid=''login-container'']'
+      strategy: testid
+      score: 0.98
+      reason: Stable data-testid attribute
+      element_text: 'Accepted usernames are: standard_user locked_out_user problem_user
+        performance_glitch_user error_user visual_user Password for all users: secret_sauce'
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: div
+        role: ''
+        text: 'Accepted usernames are: standard_user locked_out_user problem_user
+          performance_glitch_user error_user visual_user Password for all users: secret_sauce'
+        label: ''
+        placeholder: ''
+        input_type: ''
+        test_id: login-container
+        element_id: ''
+        name: ''
+        css_path: div[data-testid="login-container"]
+        href: ''
+        value: ''
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+    - locator: page.locator('div[data-testid="login-container"]')
+      strategy: css
+      score: 0.58
+      reason: CSS path fallback
+      element_text: 'Accepted usernames are: standard_user locked_out_user problem_user
+        performance_glitch_user error_user visual_user Password for all users: secret_sauce'
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: div
+        role: ''
+        text: 'Accepted usernames are: standard_user locked_out_user problem_user
+          performance_glitch_user error_user visual_user Password for all users: secret_sauce'
+        label: ''
+        placeholder: ''
+        input_type: ''
+        test_id: login-container
+        element_id: ''
+        name: ''
+        css_path: div[data-testid="login-container"]
+        href: ''
+        value: ''
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+  - tag: input
+    role: textbox
+    text: ''
+    label: ''
+    placeholder: Username
+    name: user-name
+    element_id: user-name
+    test_id: username
+    css_path: input#user-name
+    visible: true
+    recommended_locators:
+    - locator: '[data-testid=''username'']'
+      strategy: testid
+      score: 0.98
+      reason: Stable data-testid attribute
+      element_text: ''
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: input
+        role: textbox
+        text: ''
+        label: ''
+        placeholder: Username
+        input_type: text
+        test_id: username
+        element_id: user-name
+        name: user-name
+        css_path: input#user-name
+        href: ''
+        value: ''
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+    - locator: page.getByPlaceholder('Username')
+      strategy: placeholder
+      score: 0.88
+      reason: Placeholder based locator
+      element_text: ''
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: input
+        role: textbox
+        text: ''
+        label: ''
+        placeholder: Username
+        input_type: text
+        test_id: username
+        element_id: user-name
+        name: user-name
+        css_path: input#user-name
+        href: ''
+        value: ''
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+    - locator: '#user-name'
+      strategy: id
+      score: 0.84
+      reason: Direct id selector
+      element_text: ''
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: input
+        role: textbox
+        text: ''
+        label: ''
+        placeholder: Username
+        input_type: text
+        test_id: username
+        element_id: user-name
+        name: user-name
+        css_path: input#user-name
+        href: ''
+        value: ''
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+    - locator: '[name=''user-name'']'
+      strategy: name
+      score: 0.82
+      reason: Form name selector
+      element_text: ''
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: input
+        role: textbox
+        text: ''
+        label: ''
+        placeholder: Username
+        input_type: text
+        test_id: username
+        element_id: user-name
+        name: user-name
+        css_path: input#user-name
+        href: ''
+        value: ''
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+  - tag: input
+    role: textbox
+    text: ''
+    label: ''
+    placeholder: Password
+    name: password
+    element_id: password
+    test_id: password
+    css_path: input#password
+    visible: true
+    recommended_locators:
+    - locator: '[data-testid=''password'']'
+      strategy: testid
+      score: 0.98
+      reason: Stable data-testid attribute
+      element_text: ''
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: input
+        role: textbox
+        text: ''
+        label: ''
+        placeholder: Password
+        input_type: password
+        test_id: password
+        element_id: password
+        name: password
+        css_path: input#password
+        href: ''
+        value: ''
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+    - locator: page.getByPlaceholder('Password')
+      strategy: placeholder
+      score: 0.88
+      reason: Placeholder based locator
+      element_text: ''
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: input
+        role: textbox
+        text: ''
+        label: ''
+        placeholder: Password
+        input_type: password
+        test_id: password
+        element_id: password
+        name: password
+        css_path: input#password
+        href: ''
+        value: ''
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+    - locator: '#password'
+      strategy: id
+      score: 0.84
+      reason: Direct id selector
+      element_text: ''
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: input
+        role: textbox
+        text: ''
+        label: ''
+        placeholder: Password
+        input_type: password
+        test_id: password
+        element_id: password
+        name: password
+        css_path: input#password
+        href: ''
+        value: ''
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+    - locator: '[name=''password'']'
+      strategy: name
+      score: 0.82
+      reason: Form name selector
+      element_text: ''
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: input
+        role: textbox
+        text: ''
+        label: ''
+        placeholder: Password
+        input_type: password
+        test_id: password
+        element_id: password
+        name: password
+        css_path: input#password
+        href: ''
+        value: ''
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+  - tag: input
+    role: button
+    text: ''
+    label: ''
+    placeholder: ''
+    name: login-button
+    element_id: login-button
+    test_id: login-button
+    css_path: input#login-button
+    visible: true
+    recommended_locators:
+    - locator: '[data-testid=''login-button'']'
+      strategy: testid
+      score: 0.98
+      reason: Stable data-testid attribute
+      element_text: ''
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: input
+        role: button
+        text: ''
+        label: ''
+        placeholder: ''
+        input_type: submit
+        test_id: login-button
+        element_id: login-button
+        name: login-button
+        css_path: input#login-button
+        href: ''
+        value: Login
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+    - locator: '#login-button'
+      strategy: id
+      score: 0.84
+      reason: Direct id selector
+      element_text: ''
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: input
+        role: button
+        text: ''
+        label: ''
+        placeholder: ''
+        input_type: submit
+        test_id: login-button
+        element_id: login-button
+        name: login-button
+        css_path: input#login-button
+        href: ''
+        value: Login
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+    - locator: '[name=''login-button'']'
+      strategy: name
+      score: 0.82
+      reason: Form name selector
+      element_text: ''
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: input
+        role: button
+        text: ''
+        label: ''
+        placeholder: ''
+        input_type: submit
+        test_id: login-button
+        element_id: login-button
+        name: login-button
+        css_path: input#login-button
+        href: ''
+        value: Login
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+    - locator: page.locator('input#login-button')
+      strategy: css
+      score: 0.58
+      reason: CSS path fallback
+      element_text: ''
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: input
+        role: button
+        text: ''
+        label: ''
+        placeholder: ''
+        input_type: submit
+        test_id: login-button
+        element_id: login-button
+        name: login-button
+        css_path: input#login-button
+        href: ''
+        value: Login
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+  - tag: div
+    role: ''
+    text: 'Accepted usernames are: standard_user locked_out_user problem_user performance_glitch_user
+      error_user visual_user Password for all users: secret_sauce'
+    label: ''
+    placeholder: ''
+    name: ''
+    element_id: ''
+    test_id: login-credentials-container
+    css_path: div[data-testid="login-credentials-container"]
+    visible: true
+    recommended_locators:
+    - locator: '[data-testid=''login-credentials-container'']'
+      strategy: testid
+      score: 0.98
+      reason: Stable data-testid attribute
+      element_text: 'Accepted usernames are: standard_user locked_out_user problem_user
+        performance_glitch_user error_user visual_user Password for all users: secret_sauce'
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: div
+        role: ''
+        text: 'Accepted usernames are: standard_user locked_out_user problem_user
+          performance_glitch_user error_user visual_user Password for all users: secret_sauce'
+        label: ''
+        placeholder: ''
+        input_type: ''
+        test_id: login-credentials-container
+        element_id: ''
+        name: ''
+        css_path: div[data-testid="login-credentials-container"]
+        href: ''
+        value: ''
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+    - locator: page.locator('div[data-testid="login-credentials-container"]')
+      strategy: css
+      score: 0.58
+      reason: CSS path fallback
+      element_text: 'Accepted usernames are: standard_user locked_out_user problem_user
+        performance_glitch_user error_user visual_user Password for all users: secret_sauce'
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: div
+        role: ''
+        text: 'Accepted usernames are: standard_user locked_out_user problem_user
+          performance_glitch_user error_user visual_user Password for all users: secret_sauce'
+        label: ''
+        placeholder: ''
+        input_type: ''
+        test_id: login-credentials-container
+        element_id: ''
+        name: ''
+        css_path: div[data-testid="login-credentials-container"]
+        href: ''
+        value: ''
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+  - tag: div
+    role: ''
+    text: 'Accepted usernames are: standard_user locked_out_user problem_user performance_glitch_user
+      error_user visual_user'
+    label: ''
+    placeholder: ''
+    name: ''
+    element_id: login_credentials
+    test_id: login-credentials
+    css_path: div#login_credentials
+    visible: true
+    recommended_locators:
+    - locator: '[data-testid=''login-credentials'']'
+      strategy: testid
+      score: 0.98
+      reason: Stable data-testid attribute
+      element_text: 'Accepted usernames are: standard_user locked_out_user problem_user
+        performance_glitch_user error_user visual_user'
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: div
+        role: ''
+        text: 'Accepted usernames are: standard_user locked_out_user problem_user
+          performance_glitch_user error_user visual_user'
+        label: ''
+        placeholder: ''
+        input_type: ''
+        test_id: login-credentials
+        element_id: login_credentials
+        name: ''
+        css_path: div#login_credentials
+        href: ''
+        value: ''
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+    - locator: '#login_credentials'
+      strategy: id
+      score: 0.84
+      reason: Direct id selector
+      element_text: 'Accepted usernames are: standard_user locked_out_user problem_user
+        performance_glitch_user error_user visual_user'
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: div
+        role: ''
+        text: 'Accepted usernames are: standard_user locked_out_user problem_user
+          performance_glitch_user error_user visual_user'
+        label: ''
+        placeholder: ''
+        input_type: ''
+        test_id: login-credentials
+        element_id: login_credentials
+        name: ''
+        css_path: div#login_credentials
+        href: ''
+        value: ''
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+    - locator: page.locator('div#login_credentials')
+      strategy: css
+      score: 0.58
+      reason: CSS path fallback
+      element_text: 'Accepted usernames are: standard_user locked_out_user problem_user
+        performance_glitch_user error_user visual_user'
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: div
+        role: ''
+        text: 'Accepted usernames are: standard_user locked_out_user problem_user
+          performance_glitch_user error_user visual_user'
+        label: ''
+        placeholder: ''
+        input_type: ''
+        test_id: login-credentials
+        element_id: login_credentials
+        name: ''
+        css_path: div#login_credentials
+        href: ''
+        value: ''
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+  - tag: div
+    role: ''
+    text: 'Password for all users: secret_sauce'
+    label: ''
+    placeholder: ''
+    name: ''
+    element_id: ''
+    test_id: login-password
+    css_path: div[data-testid="login-password"]
+    visible: true
+    recommended_locators:
+    - locator: '[data-testid=''login-password'']'
+      strategy: testid
+      score: 0.98
+      reason: Stable data-testid attribute
+      element_text: 'Password for all users: secret_sauce'
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: div
+        role: ''
+        text: 'Password for all users: secret_sauce'
+        label: ''
+        placeholder: ''
+        input_type: ''
+        test_id: login-password
+        element_id: ''
+        name: ''
+        css_path: div[data-testid="login-password"]
+        href: ''
+        value: ''
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/
+    - locator: page.locator('div[data-testid="login-password"]')
+      strategy: css
+      score: 0.58
+      reason: CSS path fallback
+      element_text: 'Password for all users: secret_sauce'
+      page_url: https://www.saucedemo.com/
+      element_summary:
+        tag: div
+        role: ''
+        text: 'Password for all users: secret_sauce'
+        label: ''
+        placeholder: ''
+        input_type: ''
+        test_id: login-password
+        element_id: ''
+        name: ''
+        css_path: div[data-testid="login-password"]
+        href: ''
+        value: ''
+        options: []
+        frame_path: main
+        visible: true
+        url: https://www.saucedemo.com/

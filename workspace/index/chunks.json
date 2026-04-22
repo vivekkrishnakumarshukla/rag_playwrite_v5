@@ -1,0 +1,315 @@
+[
+  {
+    "chunk_id": "07f25a3a8282cc01",
+    "file_path": "examples\\sample_framework\\data\\users.json",
+    "category": "code",
+    "symbol": "anonymous",
+    "text": "{\n  \"standardUser\": {\n    \"username\": \"standard_user\",\n    \"password\": \"secret_sauce\"\n  }\n}",
+    "start_line": 1,
+    "end_line": 6,
+    "token_count": 27,
+    "metadata": {
+      "fallback_window": true
+    }
+  },
+  {
+    "chunk_id": "456cfbf382acb695",
+    "file_path": "examples\\sample_framework\\package-lock.json",
+    "category": "code",
+    "symbol": "anonymous",
+    "text": "{\n  \"name\": \"sample-enterprise-playwright-framework\",\n  \"version\": \"1.0.0\",\n  \"lockfileVersion\": 3,\n  \"requires\": true,\n  \"packages\": {\n    \"\": {\n      \"name\": \"sample-enterprise-playwright-framework\",\n      \"version\": \"1.0.0\",\n      \"devDependencies\": {\n        \"@playwright/test\": \"^1.52.0\"\n      }\n    },\n    \"node_modules/@playwright/test\": {\n      \"version\": \"1.59.1\",\n      \"resolved\": \"https://registry.npmjs.org/@playwright/test/-/test-1.59.1.tgz\",\n      \"integrity\": \"sha512-PG6q63nQg5c9rIi4/Z5lR5IVF7yU5MqmKaPOe0HSc0O2cX1fPi96sUQu5j7eo4gKCkB2AnNGoWt7y4/Xx3Kcqg==\",\n      \"dev\": true,\n      \"license\": \"Apache-2.0\",\n      \"dependencies\": {\n        \"playwright\": \"1.59.1\"\n      },\n      \"bin\": {\n        \"playwright\": \"cli.js\"\n      },\n      \"engines\": {\n        \"node\": \">=18\"\n      }\n    },\n    \"node_modules/fsevents\": {\n      \"version\": \"2.3.2\",\n      \"resolved\": \"https://registry.npmjs.org/fsevents/-/fsevents-2.3.2.tgz\",\n      \"integrity\": \"sha512-xiqMQR4xAeHTuB9uWm+fFRcIOgKBMiOBP+eXiyT7jsgVCq1bkVygt00oASowB7EdtpOHaaPgKt812P9ab+DDKA==\",\n      \"dev\": true,\n      \"hasInstallScript\": true,\n      \"license\": \"MIT\",\n      \"optional\": true,\n      \"os\": [\n        \"darwin\"\n      ],\n      \"engines\": {\n        \"node\": \"^8.16.0 || ^10.6.0 || >=11.0.0\"\n      }\n    },\n    \"node_modules/playwright\": {\n      \"version\": \"1.59.1\",\n      \"resolved\": \"https://registry.npmjs.org/playwright/-/playwright-1.59.1.tgz\",\n      \"integrity\": \"sha512-C8oWjPR3F81yljW9o5OxcWzfh6avkVwDD2VYdwIGqTkl+OGFISgypqzfu7dOe4QNLL2aqcWBmI3PMtLIK233lw==\",\n      \"dev\": true,\n      \"license\": \"Apache-2.0\",\n      \"dependencies\": {\n        \"playwright-core\": \"1.59.1\"\n      },\n      \"bin\": {\n        \"playwright\": \"cli.js\"\n      },\n      \"engines\": {\n        \"node\": \">=18\"\n      },\n      \"optionalDependencies\": {\n        \"fsevents\": \"2.3.2\"\n      }\n    },\n    \"node_modules/playwright-core\": {\n      \"version\": \"1.59.1\",\n      \"resolved\": \"https://registry.npmjs.org/playwright-core/-/playwright-core-1.59.1.tgz\",\n      \"integrity\": \"sha512-HBV/RJg81z5BiiZ9yPzIiClYV/QMsDCKUyogwH9p3MCP6IYjUFu/MActgYAvK0oWyV9NlwM3GLBjADyWgydVyg==\",\n      \"dev\": true,\n      \"license\": \"Apache-2.0\",\n      \"bin\": {\n        \"playwright-core\": \"cli.js\"\n      },\n      \"engines\": {\n        \"node\": \">=18\"\n      }\n    }\n  }\n}",
+    "start_line": 1,
+    "end_line": 78,
+    "token_count": 871,
+    "metadata": {
+      "fallback_window": true
+    }
+  },
+  {
+    "chunk_id": "d2a4f2f148355724",
+    "file_path": "examples\\sample_framework\\package.json",
+    "category": "code",
+    "symbol": "anonymous",
+    "text": "{\n  \"name\": \"sample-enterprise-playwright-framework\",\n  \"version\": \"1.0.0\",\n  \"private\": true,\n  \"scripts\": {\n    \"test\": \"playwright test\",\n    \"test:headed\": \"playwright test --headed\",\n    \"report\": \"playwright show-report\"\n  },\n  \"devDependencies\": {\n    \"@playwright/test\": \"^1.52.0\"\n  }\n}",
+    "start_line": 1,
+    "end_line": 13,
+    "token_count": 91,
+    "metadata": {
+      "fallback_window": true
+    }
+  },
+  {
+    "chunk_id": "a0bcefcbcc9ad1e5",
+    "file_path": "examples\\sample_framework\\pageObjects\\HomePage.js",
+    "category": "page_object",
+    "symbol": "anonymous",
+    "text": "const { homePageLocators } = require('../pages/HomePage');",
+    "start_line": 1,
+    "end_line": 1,
+    "token_count": 14,
+    "metadata": {}
+  },
+  {
+    "chunk_id": "e8e3e942c65d293e",
+    "file_path": "examples\\sample_framework\\pageObjects\\HomePage.js",
+    "category": "page_object",
+    "symbol": "HomePage",
+    "text": "class HomePage {",
+    "start_line": 2,
+    "end_line": 3,
+    "token_count": 3,
+    "metadata": {}
+  },
+  {
+    "chunk_id": "c5781fe315f995fa",
+    "file_path": "examples\\sample_framework\\pageObjects\\HomePage.js",
+    "category": "page_object",
+    "symbol": "constructor",
+    "text": "constructor(page) {\n    this.page = page;\n  }\n\n  // write locator for product title",
+    "start_line": 4,
+    "end_line": 8,
+    "token_count": 19,
+    "metadata": {}
+  },
+  {
+    "chunk_id": "b70204f92a8b03ab",
+    "file_path": "examples\\sample_framework\\pageObjects\\HomePage.js",
+    "category": "page_object",
+    "symbol": "verifyPageTitle",
+    "text": "async verifyPageTitle(expectedText) {\n    // verify product title\n  }\n}\n\nmodule.exports = { HomePage };",
+    "start_line": 9,
+    "end_line": 14,
+    "token_count": 23,
+    "metadata": {}
+  },
+  {
+    "chunk_id": "5aad44e689f8d810",
+    "file_path": "examples\\sample_framework\\pageObjects\\LoginPage.js",
+    "category": "page_object",
+    "symbol": "anonymous",
+    "text": "const { expect } = require('@playwright/test');\nconst { loginPageLocators } = require('../pages/LoginPage');\nconst { homePageLocators } = require('../pages/HomePage');",
+    "start_line": 1,
+    "end_line": 3,
+    "token_count": 39,
+    "metadata": {}
+  },
+  {
+    "chunk_id": "bae8566b8c8949d1",
+    "file_path": "examples\\sample_framework\\pageObjects\\LoginPage.js",
+    "category": "page_object",
+    "symbol": "LoginPage",
+    "text": "class LoginPage {",
+    "start_line": 4,
+    "end_line": 5,
+    "token_count": 3,
+    "metadata": {}
+  },
+  {
+    "chunk_id": "14c1fadd2a21eb4a",
+    "file_path": "examples\\sample_framework\\pageObjects\\LoginPage.js",
+    "category": "page_object",
+    "symbol": "constructor",
+    "text": "constructor(page) {\n    this.page = page;\n  }",
+    "start_line": 6,
+    "end_line": 8,
+    "token_count": 12,
+    "metadata": {}
+  },
+  {
+    "chunk_id": "b11bb33dddc87d23",
+    "file_path": "examples\\sample_framework\\pageObjects\\LoginPage.js",
+    "category": "page_object",
+    "symbol": "enterUsername",
+    "text": "async enterUsername(value) {\n    // pass the value to username input box\n  }",
+    "start_line": 9,
+    "end_line": 12,
+    "token_count": 18,
+    "metadata": {}
+  },
+  {
+    "chunk_id": "b1451ac00119b4a7",
+    "file_path": "examples\\sample_framework\\pageObjects\\LoginPage.js",
+    "category": "page_object",
+    "symbol": "enterPassword",
+    "text": "async enterPassword(value) {\n    // pass the value to password input box\n  }",
+    "start_line": 13,
+    "end_line": 16,
+    "token_count": 18,
+    "metadata": {}
+  },
+  {
+    "chunk_id": "64a18d5cfbd51b20",
+    "file_path": "examples\\sample_framework\\pageObjects\\LoginPage.js",
+    "category": "page_object",
+    "symbol": "open",
+    "text": "async open(url) {\n    // pass the url in login page\n    // verify dashboard page title\n  }",
+    "start_line": 17,
+    "end_line": 22,
+    "token_count": 23,
+    "metadata": {}
+  },
+  {
+    "chunk_id": "745b0fa069ede923",
+    "file_path": "examples\\sample_framework\\pageObjects\\LoginPage.js",
+    "category": "page_object",
+    "symbol": "clickLoginButton",
+    "text": "async clickLoginButton() {\n    await this.page.locator(loginPageLocators.loginButton).click();\n  }",
+    "start_line": 23,
+    "end_line": 26,
+    "token_count": 23,
+    "metadata": {}
+  },
+  {
+    "chunk_id": "339c48cd28b11fcf",
+    "file_path": "examples\\sample_framework\\pageObjects\\LoginPage.js",
+    "category": "page_object",
+    "symbol": "verifyProductsTitle",
+    "text": "async verifyProductsTitle(expectedText = 'Products') {\n    await expect(this.page.locator(homePageLocators.productsTitle)).toHaveText(expectedText);\n  }",
+    "start_line": 27,
+    "end_line": 30,
+    "token_count": 32,
+    "metadata": {}
+  },
+  {
+    "chunk_id": "a428b52e1b5127db",
+    "file_path": "examples\\sample_framework\\pageObjects\\LoginPage.js",
+    "category": "page_object",
+    "symbol": "clickNewButton",
+    "text": "async clickNewButton() {\n    // click <+New> button\n  }\n}\n\nmodule.exports = { LoginPage };",
+    "start_line": 31,
+    "end_line": 37,
+    "token_count": 23,
+    "metadata": {}
+  },
+  {
+    "chunk_id": "47c46a69bfc309fe",
+    "file_path": "examples\\sample_framework\\pages\\HomePage.js",
+    "category": "locator_page",
+    "symbol": "anonymous",
+    "text": "exports.homePageLocators = {\n  productsTitle: \".title\"\n};",
+    "start_line": 1,
+    "end_line": 3,
+    "token_count": 15,
+    "metadata": {
+      "fallback_window": true
+    }
+  },
+  {
+    "chunk_id": "560d6810edd40c3a",
+    "file_path": "examples\\sample_framework\\pages\\LoginPage.js",
+    "category": "locator_page",
+    "symbol": "anonymous",
+    "text": "exports.loginPageLocators = {\n  // locator for username input field\n  // locator for password input field\n  // locator for login button\n};",
+    "start_line": 1,
+    "end_line": 5,
+    "token_count": 31,
+    "metadata": {
+      "fallback_window": true
+    }
+  },
+  {
+    "chunk_id": "514fcdf8ec0c7b13",
+    "file_path": "examples\\sample_framework\\playwright.config.js",
+    "category": "code",
+    "symbol": "anonymous",
+    "text": "// @ts-check\nconst { defineConfig } = require('@playwright/test');\n\nmodule.exports = defineConfig({\n  testDir: './tests',\n  timeout: 60000,\n  use: {\n    headless: true,\n    trace: 'retain-on-failure',\n    screenshot: 'only-on-failure',\n    video: 'retain-on-failure',\n    baseURL: process.env.BASE_URL || 'https://www.saucedemo.com'\n  },\n  reporter: [\n    ['list'],\n    ['./reporting/customReporter.js']\n  ]\n});",
+    "start_line": 1,
+    "end_line": 18,
+    "token_count": 113,
+    "metadata": {
+      "fallback_window": true
+    }
+  },
+  {
+    "chunk_id": "a91e0c6992bbb97c",
+    "file_path": "examples\\sample_framework\\reporting\\customReporter.js",
+    "category": "code",
+    "symbol": "CustomReporter",
+    "text": "class CustomReporter {",
+    "start_line": 1,
+    "end_line": 1,
+    "token_count": 4,
+    "metadata": {}
+  },
+  {
+    "chunk_id": "c84960064f6ea54e",
+    "file_path": "examples\\sample_framework\\reporting\\customReporter.js",
+    "category": "code",
+    "symbol": "onBegin",
+    "text": "onBegin(config, suite) {\n    console.log(`Starting suite with ${suite.allTests().length} tests`);\n  }",
+    "start_line": 2,
+    "end_line": 4,
+    "token_count": 25,
+    "metadata": {}
+  },
+  {
+    "chunk_id": "c211d111f6316f43",
+    "file_path": "examples\\sample_framework\\reporting\\customReporter.js",
+    "category": "code",
+    "symbol": "onTestEnd",
+    "text": "onTestEnd(test, result) {\n    console.log(`${test.title}: ${result.status}`);\n  }",
+    "start_line": 5,
+    "end_line": 8,
+    "token_count": 21,
+    "metadata": {}
+  },
+  {
+    "chunk_id": "53439842b333706c",
+    "file_path": "examples\\sample_framework\\reporting\\customReporter.js",
+    "category": "code",
+    "symbol": "onEnd",
+    "text": "onEnd() {\n    console.log('Execution completed');\n  }\n}\n\nmodule.exports = CustomReporter;",
+    "start_line": 9,
+    "end_line": 15,
+    "token_count": 20,
+    "metadata": {}
+  },
+  {
+    "chunk_id": "a5ebf62c946c2d73",
+    "file_path": "examples\\sample_framework\\testFixtures\\base.fixture.js",
+    "category": "fixture",
+    "symbol": "base",
+    "text": "const base = require('@playwright/test');\n\nexports.test = base.test.extend({\n  app: async ({ page }, use) => {\n    await use({ page });\n  }\n});\n\nexports.expect = base.expect;",
+    "start_line": 1,
+    "end_line": 9,
+    "token_count": 42,
+    "metadata": {
+      "fallback_window": true
+    }
+  },
+  {
+    "chunk_id": "3b9dbf96b0102d11",
+    "file_path": "examples\\sample_framework\\tests\\auth\\login.smoke.spec.js",
+    "category": "test",
+    "symbol": "anonymous",
+    "text": "const { test } = require('../../testFixtures/base.fixture');\nconst { LoginPage } = require('../../pageObjects/LoginPage');\n\ntest('manual smoke login', async ({ app }) => {",
+    "start_line": 1,
+    "end_line": 4,
+    "token_count": 37,
+    "metadata": {}
+  },
+  {
+    "chunk_id": "afa10eb3744fb0d1",
+    "file_path": "examples\\sample_framework\\tests\\auth\\login.smoke.spec.js",
+    "category": "test",
+    "symbol": "loginPage",
+    "text": "const loginPage = new LoginPage(app.page);\n  await loginPage.open(process.env.BASE_URL);\n  await loginPage.enterUsername('standard_user');\n  await loginPage.enterPassword('secret_sauce');\n  await loginPage.clickLoginButton();\n  await loginPage.verifyProductsTitle('Products');\n});",
+    "start_line": 5,
+    "end_line": 11,
+    "token_count": 59,
+    "metadata": {}
+  },
+  {
+    "chunk_id": "91c4f0ff63263479",
+    "file_path": "examples\\sample_framework\\utils\\waits.js",
+    "category": "utility",
+    "symbol": "waitForNetworkIdle",
+    "text": "async function waitForNetworkIdle(page) {\n  await page.waitForLoadState('networkidle');\n}\n\nmodule.exports = { waitForNetworkIdle };",
+    "start_line": 1,
+    "end_line": 5,
+    "token_count": 27,
+    "metadata": {
+      "fallback_window": true
+    }
+  }
+]

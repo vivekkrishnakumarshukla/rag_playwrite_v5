@@ -1,0 +1,199 @@
+{
+  "framework_dir": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework",
+  "methods": [
+    {
+      "class_name": "HomePage",
+      "method_name": "verifyPageTitle",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pageObjects\\HomePage.js",
+      "body": "{\n    await expect(this.page).toHaveTitle(new RegExp(\"Products\", 'i'));\n  }",
+      "comments": [
+        "write locator for product title"
+      ],
+      "parameters": [
+        "expectedText"
+      ],
+      "line_start": 10,
+      "line_end": 12,
+      "is_incomplete": false
+    },
+    {
+      "class_name": "LoginPage",
+      "method_name": "enterUsername",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pageObjects\\LoginPage.js",
+      "body": "{\n    await this.page.locator(loginPageLocators.usernameInput).fill(value);\n  }",
+      "comments": [],
+      "parameters": [
+        "value"
+      ],
+      "line_start": 9,
+      "line_end": 12,
+      "is_incomplete": false
+    },
+    {
+      "class_name": "LoginPage",
+      "method_name": "enterPassword",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pageObjects\\LoginPage.js",
+      "body": "{\n    await this.page.locator(loginPageLocators.passwordInput).fill(value);\n  }",
+      "comments": [],
+      "parameters": [
+        "value"
+      ],
+      "line_start": 13,
+      "line_end": 16,
+      "is_incomplete": false
+    },
+    {
+      "class_name": "LoginPage",
+      "method_name": "open",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pageObjects\\LoginPage.js",
+      "body": "{\n    await this.page.goto(url);\n    await this.page.waitForLoadState('domcontentloaded');\n  }",
+      "comments": [],
+      "parameters": [
+        "url"
+      ],
+      "line_start": 17,
+      "line_end": 22,
+      "is_incomplete": false
+    },
+    {
+      "class_name": "LoginPage",
+      "method_name": "clickLoginButton",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pageObjects\\LoginPage.js",
+      "body": "{\n    await this.page.locator(loginPageLocators.loginButton).click();\n  }",
+      "comments": [],
+      "parameters": [],
+      "line_start": 23,
+      "line_end": 26,
+      "is_incomplete": false
+    },
+    {
+      "class_name": "LoginPage",
+      "method_name": "verifyProductsTitle",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pageObjects\\LoginPage.js",
+      "body": "{\n    await expect(this.page.locator(homePageLocators.productsTitle)).toHaveText(expectedText);\n  }",
+      "comments": [],
+      "parameters": [
+        "expectedText = 'Products'"
+      ],
+      "line_start": 27,
+      "line_end": 30,
+      "is_incomplete": false
+    },
+    {
+      "class_name": "LoginPage",
+      "method_name": "clickNewButton",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pageObjects\\LoginPage.js",
+      "body": "{\n    await this.page.locator(loginPageLocators.loginButton).click();\n  }",
+      "comments": [],
+      "parameters": [],
+      "line_start": 31,
+      "line_end": 34,
+      "is_incomplete": false
+    }
+  ],
+  "locators": [
+    {
+      "key": "productsTitle",
+      "value": "\".title\"",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pages\\HomePage.js",
+      "line_number": 2,
+      "comment": ""
+    },
+    {
+      "key": "verifyPageTitleLocator",
+      "value": "\"[data-testid='",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pages\\HomePage.js",
+      "line_number": 4,
+      "comment": "// Generated for step: write locator for product title"
+    },
+    {
+      "key": "enterUsernameLocator",
+      "value": "\"[data-testid='",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pages\\LoginPage.js",
+      "line_number": 6,
+      "comment": "// Generated for step: enter username"
+    },
+    {
+      "key": "enterPasswordLocator",
+      "value": "\"[data-testid='",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pages\\LoginPage.js",
+      "line_number": 8,
+      "comment": "// Generated for step: pass the value to username input box"
+    },
+    {
+      "key": "openLocator",
+      "value": "\"[data-testid='",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pages\\LoginPage.js",
+      "line_number": 10,
+      "comment": "// Generated for step: pass the value to username input box pass the value to password input box"
+    },
+    {
+      "key": "clickNewButtonLocator",
+      "value": "\"[data-testid='",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pages\\LoginPage.js",
+      "line_number": 12,
+      "comment": "// Generated for step: verify dashboard page title"
+    },
+    {
+      "key": "loginContainerLocator",
+      "value": "\"[data-testid='",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pages\\SwagLabsPage.js",
+      "line_number": 3,
+      "comment": "// Swag Labs | https://www.saucedemo.com/ | strategy=testid | Accepted usernames are: standard_user locked_out_user problem_user performance_g"
+    },
+    {
+      "key": "usernameInput",
+      "value": "\"[data-testid='",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pages\\SwagLabsPage.js",
+      "line_number": 5,
+      "comment": "// Swag Labs | https://www.saucedemo.com/ | strategy=testid | Username"
+    },
+    {
+      "key": "passwordInput",
+      "value": "\"[data-testid='",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pages\\SwagLabsPage.js",
+      "line_number": 7,
+      "comment": "// Swag Labs | https://www.saucedemo.com/ | strategy=testid | Password"
+    },
+    {
+      "key": "loginButtonButton",
+      "value": "\"[data-testid='",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pages\\SwagLabsPage.js",
+      "line_number": 9,
+      "comment": "// Swag Labs | https://www.saucedemo.com/ | strategy=testid | login-button"
+    },
+    {
+      "key": "loginCredentialsContainerLocator",
+      "value": "\"[data-testid='",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pages\\SwagLabsPage.js",
+      "line_number": 11,
+      "comment": "// Swag Labs | https://www.saucedemo.com/ | strategy=testid | Accepted usernames are: standard_user locked_out_user problem_user performance_g"
+    },
+    {
+      "key": "loginCredentialsLocator",
+      "value": "\"[data-testid='",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pages\\SwagLabsPage.js",
+      "line_number": 13,
+      "comment": "// Swag Labs | https://www.saucedemo.com/ | strategy=testid | Accepted usernames are: standard_user locked_out_user problem_user performance_g"
+    },
+    {
+      "key": "loginPasswordText",
+      "value": "\"[data-testid='",
+      "file_path": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pages\\SwagLabsPage.js",
+      "line_number": 15,
+      "comment": "// Swag Labs | https://www.saucedemo.com/ | strategy=testid | Password for all users: secret_sauce"
+    }
+  ],
+  "page_object_files": [
+    "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pageObjects\\HomePage.js",
+    "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pageObjects\\LoginPage.js",
+    "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pageObjects\\SwagLabsPage.js"
+  ],
+  "locator_files": [
+    "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pages\\HomePage.js",
+    "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pages\\LoginPage.js",
+    "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\pages\\SwagLabsPage.js"
+  ],
+  "tests_dir": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\tests\\auth",
+  "fixtures_dir": "C:\\rag_playwright_v5\\enterprise_playwright_rag\\examples\\sample_framework\\testFixtures"
+}
